@@ -1,0 +1,11 @@
+name: Orbit
+options: {bundleIdPrefix: app.orbit}
+targets:
+  Orbit:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [Sources]
+    info:
+      path: Info.plist
+      properties: {UILaunchScreen: {}, CFBundleDisplayName: Orbit}
